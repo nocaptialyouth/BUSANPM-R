@@ -18,7 +18,8 @@ window.REHAB_DATA = [
     "phone": "051-995-8275",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 중구+재활의학과/정형외과 재검색 필요"
+    "notes": "HIRA에서 중구+재활의학과/정형외과 재검색 필요",
+    "category": "의원"
   },
   {
     "id": "2",
@@ -39,7 +40,8 @@ window.REHAB_DATA = [
     "phone": "051-464-1373",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 유무는 별도 확인 필요"
+    "notes": "재활의학과 전문의 유무는 별도 확인 필요",
+    "category": "의원"
   },
   {
     "id": "4",
@@ -61,7 +63,8 @@ window.REHAB_DATA = [
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3OSQyNjEyMjIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
     "notes": "재활의학과 전문의 6명 확인",
-    "youtube": "https://www.youtube.com/@PNUH"
+    "youtube": "https://www.youtube.com/@PNUH",
+    "category": "비회복기 병원"
   },
   {
     "id": "5",
@@ -83,7 +86,8 @@ window.REHAB_DATA = [
     "sources": "http://www.damc.or.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
     "notes": "근로복지공단 재활인증의료기관 부산 25번",
-    "youtube": "https://www.youtube.com/@damc1990"
+    "youtube": "https://www.youtube.com/@damc1990",
+    "category": "비회복기 병원"
   },
   {
     "id": "6",
@@ -96,7 +100,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/외래재활",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 / 산재 재활인증",
-    "recovery": "제3기 지정",
+    "recovery": "지정(제3기)",
     "workersComp": "재활인증 확인",
     "autoInsurance": "확인필요",
     "dayRehab": "확인필요",
@@ -105,7 +109,8 @@ window.REHAB_DATA = [
     "sources": "https://www.brhmc.or.kr/InfoHpt/M30304.do / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "공식확인",
     "notes": "2023년 5월 동아대학교대신요양병원에서 동아대학교대신병원(일반병원)으로 개칭 및 제3기 회복기 재활의료기관 지정",
-    "youtube": "https://www.youtube.com/@damc1990"
+    "youtube": "https://www.youtube.com/@damc1990",
+    "category": "회복기 지정"
   },
   {
     "id": "7",
@@ -127,7 +132,8 @@ window.REHAB_DATA = [
     "sources": "http://www.bah.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ5OSQyNjEyMjIjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
     "notes": "재활의학과 전문의 수는 전화/HIRA 상세 재확인",
-    "youtube": "https://www.youtube.com/@sybah7000"
+    "youtube": "https://www.youtube.com/@sybah7000",
+    "category": "비회복기 병원"
   },
   {
     "id": "8",
@@ -148,7 +154,8 @@ window.REHAB_DATA = [
     "phone": "051-312-8875",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "자동차보험 청구 여부 전화확인 권장"
+    "notes": "자동차보험 청구 여부 전화확인 권장",
+    "category": "한방"
   },
   {
     "id": "9",
@@ -169,9 +176,9 @@ window.REHAB_DATA = [
     "phone": "051-710-0036",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.ssgmedi.co.kr/",
     "verification": "HIRA 2026.3 확인",
-    "notes": "자동차보험 청구 여부 전화확인 권장"
+    "notes": "자동차보험 청구 여부 전화확인 권장",
+    "category": "한방"
   },
-
   {
     "id": "11",
     "district": "동구",
@@ -191,7 +198,8 @@ window.REHAB_DATA = [
     "phone": "051-664-4000",
     "sources": "http://www.bongseng.co.kr/index.asp ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "봉생힐링병원과 구분 필요"
+    "notes": "봉생힐링병원과 구분 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "12",
@@ -212,7 +220,8 @@ window.REHAB_DATA = [
     "phone": "051-644-2002",
     "sources": "http://www.moonhwa.or.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 1명 이상 여부 재확인"
+    "notes": "재활의학과 전문의 1명 이상 여부 재확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "13",
@@ -233,7 +242,8 @@ window.REHAB_DATA = [
     "phone": "051-464-8110",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "정확한 주소/진료과 HIRA 확인 필요"
+    "notes": "정확한 주소/진료과 HIRA 확인 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "14",
@@ -254,7 +264,8 @@ window.REHAB_DATA = [
     "phone": "051-469-1011",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "15",
@@ -275,7 +286,8 @@ window.REHAB_DATA = [
     "phone": "051-646-0505",
     "sources": "http://jeil.naramef.com ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; http://jeil.naramef.com ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "16",
@@ -296,7 +308,8 @@ window.REHAB_DATA = [
     "phone": "051-932-3000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "자보/입원 가능 여부 전화확인"
+    "notes": "자보/입원 가능 여부 전화확인",
+    "category": "한방"
   },
   {
     "id": "17",
@@ -317,7 +330,8 @@ window.REHAB_DATA = [
     "phone": "051-412-6161",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 재확인"
+    "notes": "재활의학과 전문의 여부 재확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "18",
@@ -338,7 +352,8 @@ window.REHAB_DATA = [
     "phone": "051-414-8101",
     "sources": "http://www.ydh.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 재확인"
+    "notes": "재활의학과 전문의 여부 재확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "19",
@@ -359,7 +374,8 @@ window.REHAB_DATA = [
     "phone": "051-715-2525",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "정확한 주소/전화번호 재확인"
+    "notes": "정확한 주소/전화번호 재확인",
+    "category": "의원"
   },
   {
     "id": "20",
@@ -380,7 +396,8 @@ window.REHAB_DATA = [
     "phone": "051-416-4031",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 재확인"
+    "notes": "재활의학과 전문의 여부 재확인",
+    "category": "의원"
   },
   {
     "id": "22",
@@ -401,7 +418,8 @@ window.REHAB_DATA = [
     "phone": "051-890-6114",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3OSQzNjEyMjIjNTEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 3명 확인"
+    "notes": "재활의학과 3명 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "23",
@@ -422,7 +440,8 @@ window.REHAB_DATA = [
     "phone": "051-850-8522",
     "sources": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ2MiQyNjEwMDIjNDEjJDEjJDgjJDgz / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA/공단 확인",
-    "notes": "재활의학과 3명, 공단 재활인증"
+    "notes": "재활의학과 3명, 공단 재활인증",
+    "category": "비회복기 병원"
   },
   {
     "id": "24",
@@ -443,7 +462,8 @@ window.REHAB_DATA = [
     "phone": "051-607-0114",
     "sources": "http://www.onhospital.org ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4MiQyNjEwMDIjNjEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 1명 확인"
+    "notes": "재활의학과 1명 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "25",
@@ -464,7 +484,8 @@ window.REHAB_DATA = [
     "phone": "051-790-3300",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
-    "notes": "근로복지공단 재활인증의료기관 부산 30번"
+    "notes": "근로복지공단 재활인증의료기관 부산 30번",
+    "category": "의원"
   },
   {
     "id": "26",
@@ -485,7 +506,8 @@ window.REHAB_DATA = [
     "phone": "051-804-7582",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ4OSQzNjE0ODEjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "27",
@@ -506,7 +528,8 @@ window.REHAB_DATA = [
     "phone": "051-714-0890",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "28",
@@ -527,7 +550,8 @@ window.REHAB_DATA = [
     "phone": "051-711-1279",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "29",
@@ -548,7 +572,8 @@ window.REHAB_DATA = [
     "phone": "051-607-5300",
     "sources": "https://2nd.hangun.com/kr/",
     "verification": "후보/전화확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "30",
@@ -569,7 +594,8 @@ window.REHAB_DATA = [
     "phone": "051-991-0123",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "31",
@@ -582,7 +608,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/외래재활",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 / 산재 재활인증",
-    "recovery": "제3기 지정",
+    "recovery": "지정(제3기)",
     "workersComp": "재활인증 확인",
     "autoInsurance": "확인필요",
     "dayRehab": "확인필요",
@@ -591,7 +617,8 @@ window.REHAB_DATA = [
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkMzgxMzUxIzIxIyQxIyQ1IyQxMyQzNjE4MzIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
     "notes": "HIRA 특수진료가능분야에 회복기 재활의료기관 확인",
-    "youtube": "https://www.youtube.com/@walkrehab"
+    "youtube": "https://www.youtube.com/@walkrehab",
+    "category": "회복기 지정"
   },
   {
     "id": "32",
@@ -612,7 +639,8 @@ window.REHAB_DATA = [
     "phone": "051-503-2111",
     "sources": "http://www.gwanghyehospital.com ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ2MiQzNjEwMDIjNjEjJDEjJDAjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 2명 확인"
+    "notes": "재활의학과 2명 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "33",
@@ -633,7 +661,8 @@ window.REHAB_DATA = [
     "phone": "051-503-8288",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkMzgxMzUxIzIxIyQxIyQ5IyQ4MiQyNjE4MzIjNTEjJDEjJDIjJDgz / https://sebom.co.kr/",
     "verification": "HIRA 2026.3 확인",
-    "notes": "사용자 요청 누락기관 추가"
+    "notes": "사용자 요청 누락기관 추가",
+    "category": "비회복기 병원"
   },
   {
     "id": "34",
@@ -654,7 +683,8 @@ window.REHAB_DATA = [
     "phone": "051-554-1233",
     "sources": "http://www.ddh.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "35",
@@ -675,7 +705,8 @@ window.REHAB_DATA = [
     "phone": "051-520-5500",
     "sources": "http://www.drbs.or.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "36",
@@ -696,7 +727,8 @@ window.REHAB_DATA = [
     "phone": "051-555-7588",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "37",
@@ -717,7 +749,8 @@ window.REHAB_DATA = [
     "phone": "051-978-1000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "자보/입원 여부 확인 필요"
+    "notes": "자보/입원 여부 확인 필요",
+    "category": "한방"
   },
   {
     "id": "38",
@@ -730,7 +763,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/외래재활",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 / 산재 재활인증",
-    "recovery": "제3기 지정",
+    "recovery": "지정(제3기)",
     "workersComp": "재활인증 확인",
     "autoInsurance": "확인필요",
     "dayRehab": "확인필요",
@@ -738,7 +771,8 @@ window.REHAB_DATA = [
     "phone": "051-629-8000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.brhmc.or.kr/InfoHpt/M30304.do / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
-    "notes": "회복기·산재 재활인증"
+    "notes": "회복기·산재 재활인증",
+    "category": "회복기 지정"
   },
   {
     "id": "39",
@@ -751,7 +785,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/외래재활",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 / 산재 재활인증",
-    "recovery": "제3기 지정",
+    "recovery": "지정(제3기)",
     "workersComp": "재활인증 확인",
     "autoInsurance": "확인필요",
     "dayRehab": "확인필요",
@@ -759,7 +793,8 @@ window.REHAB_DATA = [
     "phone": "051-668-6000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.brhmc.or.kr/InfoHpt/M30304.do / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
-    "notes": "제3기 회복기 지정 기관으로 추가 반영"
+    "notes": "제3기 회복기 지정 기관으로 추가 반영",
+    "category": "회복기 지정"
   },
   {
     "id": "40",
@@ -780,7 +815,8 @@ window.REHAB_DATA = [
     "phone": "051-933-7114",
     "sources": "https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "후보/전화확인",
-    "notes": "재활의학과 전문의 수 확인 필요"
+    "notes": "재활의학과 전문의 수 확인 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "42",
@@ -801,7 +837,8 @@ window.REHAB_DATA = [
     "phone": "051-612-0075",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "43",
@@ -822,7 +859,8 @@ window.REHAB_DATA = [
     "phone": "051-638-7575",
     "sources": "https://www.willishospital.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.willishospital.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "44",
@@ -843,7 +881,8 @@ window.REHAB_DATA = [
     "phone": "1577-0007",
     "sources": "https://www.jaseng.co.kr/clinic/industrial-accident-hospital.do",
     "verification": "후보/전화확인",
-    "notes": "산재지정은 근로복지공단 산재지정의료기관 찾기로 최종 확인"
+    "notes": "산재지정은 근로복지공단 산재지정의료기관 찾기로 최종 확인",
+    "category": "한방"
   },
   {
     "id": "45",
@@ -856,7 +895,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/외래재활",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 / 산재 재활인증",
-    "recovery": "제3기 지정",
+    "recovery": "지정(제3기)",
     "workersComp": "재활인증 확인",
     "autoInsurance": "확인필요",
     "dayRehab": "확인필요",
@@ -864,7 +903,8 @@ window.REHAB_DATA = [
     "phone": "051-363-2331",
     "sources": "https://www.brhmc.or.kr/InfoHpt/M30304.do / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "공식확인",
-    "notes": "회복기·산재 재활인증"
+    "notes": "회복기·산재 재활인증",
+    "category": "회복기 지정"
   },
   {
     "id": "46",
@@ -885,7 +925,8 @@ window.REHAB_DATA = [
     "phone": "051-366-7000",
     "sources": "https://www.bumin.co.kr/gupo ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
-    "notes": "산재재활인증_부산 기존 목록 기준"
+    "notes": "산재재활인증_부산 기존 목록 기준",
+    "category": "비회복기 병원"
   },
   {
     "id": "47",
@@ -906,7 +947,8 @@ window.REHAB_DATA = [
     "phone": "051-330-3000",
     "sources": "https://www.bumin.co.kr/busan/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "구포부민/부산부민 명칭 구분 필요"
+    "notes": "구포부민/부산부민 명칭 구분 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "48",
@@ -927,7 +969,8 @@ window.REHAB_DATA = [
     "phone": "051-363-0331",
     "sources": "https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "후보/전화확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "49",
@@ -948,7 +991,8 @@ window.REHAB_DATA = [
     "phone": "051-342-7272",
     "sources": "http://www.busangh.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; http://www.busangh.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "52",
@@ -961,7 +1005,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/외래/주간재활 가능성",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 / 산재 재활인증",
-    "recovery": "제3기 지정",
+    "recovery": "지정(제3기)",
     "workersComp": "재활인증 확인",
     "autoInsurance": "확인필요",
     "dayRehab": "가능성 높음(일상재활/낮병동 공개자료 기반)",
@@ -970,7 +1014,8 @@ window.REHAB_DATA = [
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.brhmc.or.kr/InfoHpt/M30304.do / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
     "notes": "낮병동 명칭은 병원 확인 권장",
-    "youtube": "https://www.youtube.com/@happysharingsns"
+    "youtube": "https://www.youtube.com/@happysharingsns",
+    "category": "회복기 지정"
   },
   {
     "id": "53",
@@ -992,7 +1037,8 @@ window.REHAB_DATA = [
     "sources": "http://www.paik.ac.kr/haeundae/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4MiQyNjE0ODEjODEjJDEjJDIjJDgz",
     "verification": "HIRA 2026.3 확인",
     "notes": "재활의학과 3명 확인",
-    "youtube": "https://www.youtube.com/@paik_haeundae"
+    "youtube": "https://www.youtube.com/@paik_haeundae",
+    "category": "비회복기 병원"
   },
   {
     "id": "54",
@@ -1013,7 +1059,8 @@ window.REHAB_DATA = [
     "phone": "051-608-7000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.eroodah.com/ / https://ddoga.co.kr/ltch/13/JDQ4MTAxMiM1MSMkMSMkMCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ5OSQyNjEwMDIjODEjJDEjJDIjJDgz/W01",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "55",
@@ -1034,7 +1081,8 @@ window.REHAB_DATA = [
     "phone": "051-780-5555",
     "sources": "https://www.busangh.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.busangh.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ4MiQyNjE4MzIjNTEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "56",
@@ -1055,7 +1103,8 @@ window.REHAB_DATA = [
     "phone": "051-709-3000",
     "sources": "http://www.hshos.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "57",
@@ -1076,7 +1125,8 @@ window.REHAB_DATA = [
     "phone": "051-704-7575",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMiMkMCMkMDAkNDgxMTkxIzIxIyQxIyQxIyQ3OSQyNjEyMjIjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "주소/전화 확인"
+    "notes": "주소/전화 확인",
+    "category": "의원"
   },
   {
     "id": "58",
@@ -1097,7 +1147,8 @@ window.REHAB_DATA = [
     "phone": "051-602-8000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "59",
@@ -1118,7 +1169,8 @@ window.REHAB_DATA = [
     "phone": "051-791-5104",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.jaseng.co.kr/clinic/industrial-accident-hospital.do",
     "verification": "HIRA 2026.3 확인",
-    "notes": "산재/자보 최종확인은 공단·HIRA 자보 기준 필요"
+    "notes": "산재/자보 최종확인은 공단·HIRA 자보 기준 필요",
+    "category": "한방"
   },
   {
     "id": "60",
@@ -1139,7 +1191,8 @@ window.REHAB_DATA = [
     "phone": "051-713-2000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMiMkMCMkMDAkNDgxMTkxIzExIyQxIyQzIyQxMyQyNjEwMDIjNDEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 1명, 물리치료사/작업치료사 확인"
+    "notes": "재활의학과 1명, 물리치료사/작업치료사 확인",
+    "category": "의원"
   },
   {
     "id": "61",
@@ -1160,7 +1213,8 @@ window.REHAB_DATA = [
     "phone": "051-987-0001",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMiMkMCMkMDAkNDgxMTkxIzIxIyQxIyQxIyQ3MiQyNjE0ODEjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 1명 확인"
+    "notes": "재활의학과 1명 확인",
+    "category": "의원"
   },
   {
     "id": "62",
@@ -1181,7 +1235,8 @@ window.REHAB_DATA = [
     "phone": "051-291-8275",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMiMkMCMkMDAkNDgxOTYxIzUxIyQxIyQ1IyQwMyQyNjEyMjIjNTEjJDEjJDIjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 1명 확인"
+    "notes": "재활의학과 1명 확인",
+    "category": "의원"
   },
   {
     "id": "63",
@@ -1202,7 +1257,8 @@ window.REHAB_DATA = [
     "phone": "051-1599-8275",
     "sources": "http://www.bonhospital.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "64",
@@ -1223,7 +1279,8 @@ window.REHAB_DATA = [
     "phone": "051-293-7766",
     "sources": "http://www.centu.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "65",
@@ -1244,7 +1301,8 @@ window.REHAB_DATA = [
     "phone": "051-204-9998",
     "sources": "http://www.champyonhan.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; http://www.champyonhan.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ3OSQyNjE4MzIjNDEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "66",
@@ -1265,7 +1323,8 @@ window.REHAB_DATA = [
     "phone": "051-203-0288",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "67",
@@ -1286,7 +1345,8 @@ window.REHAB_DATA = [
     "phone": "051-208-8601",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "68",
@@ -1307,7 +1367,8 @@ window.REHAB_DATA = [
     "phone": "051-519-8000",
     "sources": "http://www.medwill.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkMzgxMzUxIzExIyQxIyQ3IyQ3OSQyNjEyMjIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "사용자 요청 누락기관 추가, 재활의학과 3명 확인"
+    "notes": "사용자 요청 누락기관 추가, 재활의학과 3명 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "69",
@@ -1328,7 +1389,8 @@ window.REHAB_DATA = [
     "phone": "051-255-0200",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkMzgxMzUxIzIxIyQyIyQ5IyQwMCQzNjEwMDIjNzEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 2명 확인"
+    "notes": "재활의학과 2명 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "70",
@@ -1349,7 +1411,8 @@ window.REHAB_DATA = [
     "phone": "051-531-2331",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMiMkMCMkMDAkMzgxOTYxIzIxIyQxIyQ1IyQ4OSQyNjE4MzIjNDEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 1명 확인"
+    "notes": "재활의학과 1명 확인",
+    "category": "의원"
   },
   {
     "id": "72",
@@ -1370,7 +1433,8 @@ window.REHAB_DATA = [
     "phone": "051-582-0100",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "73",
@@ -1391,7 +1455,8 @@ window.REHAB_DATA = [
     "phone": "051-532-7533",
     "sources": "https://www.hjyoyang.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hjyoyang.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "74",
@@ -1412,7 +1477,8 @@ window.REHAB_DATA = [
     "phone": "051-514-7277",
     "sources": "http://www.sarangmedicare.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; http://www.sarangmedicare.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "75",
@@ -1433,7 +1499,8 @@ window.REHAB_DATA = [
     "phone": "051-583-1205",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzIxIyQxIyQ1IyQ5OSQ0NjEwMDIjNjEjJDEjJDAjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "한방재활의학과는 HIRA에서 0명으로 표시되어 전문의 여부 주의"
+    "notes": "한방재활의학과는 HIRA에서 0명으로 표시되어 전문의 여부 주의",
+    "category": "한방"
   },
   {
     "id": "76",
@@ -1454,7 +1521,8 @@ window.REHAB_DATA = [
     "phone": "051-974-8300",
     "sources": "https://www.bigmind.co.kr/bigmind.php ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "77",
@@ -1475,7 +1543,8 @@ window.REHAB_DATA = [
     "phone": "051-201-8854",
     "sources": "http://www.okmiso.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "78",
@@ -1496,7 +1565,8 @@ window.REHAB_DATA = [
     "phone": "051-717-0230",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "소아재활 실제 운영 여부 확인 필요"
+    "notes": "소아재활 실제 운영 여부 확인 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "79",
@@ -1517,7 +1587,8 @@ window.REHAB_DATA = [
     "phone": "051-292-8275",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 보유 여부 확인 필요"
+    "notes": "재활의학과 전문의 보유 여부 확인 필요",
+    "category": "의원"
   },
   {
     "id": "80",
@@ -1538,7 +1609,8 @@ window.REHAB_DATA = [
     "phone": "051-207-1365",
     "sources": "https://www.365danaseul.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://365danaseul.com/location/",
     "verification": "HIRA 2026.3 확인",
-    "notes": "자보 청구 여부 전화확인"
+    "notes": "자보 청구 여부 전화확인",
+    "category": "한방"
   },
   {
     "id": "82",
@@ -1559,7 +1631,8 @@ window.REHAB_DATA = [
     "phone": "051-507-3000",
     "sources": "http://www.busanmc.or.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&isPopupYn=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ5OSQyNjE0ODEjODEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 2명 확인"
+    "notes": "재활의학과 2명 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "84",
@@ -1580,7 +1653,8 @@ window.REHAB_DATA = [
     "phone": "051-710-1900",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "85",
@@ -1601,7 +1675,8 @@ window.REHAB_DATA = [
     "phone": "051-752-1990",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "86",
@@ -1622,7 +1697,8 @@ window.REHAB_DATA = [
     "phone": "051-257-9898",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "87",
@@ -1643,7 +1719,8 @@ window.REHAB_DATA = [
     "phone": "051-866-5300",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "89",
@@ -1656,7 +1733,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/외래재활",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 가능성 / 산재 재활인증 여부 확인",
-    "recovery": "제3기 지정 여부 확인필요",
+    "recovery": "해당없음",
     "workersComp": "산재지정 여부 확인필요",
     "autoInsurance": "확인필요",
     "dayRehab": "확인필요",
@@ -1664,7 +1741,8 @@ window.REHAB_DATA = [
     "phone": "051-750-5000",
     "sources": "https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "후보/전화확인",
-    "notes": "회복기 제3기 지정 여부 최종 확인 필요"
+    "notes": "회복기 제3기 지정 여부 최종 확인 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "90",
@@ -1685,7 +1763,8 @@ window.REHAB_DATA = [
     "phone": "051-625-0900",
     "sources": "http://gang-an.or.kr/index.php ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 수 확인 필요"
+    "notes": "재활의학과 전문의 수 확인 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "91",
@@ -1706,7 +1785,8 @@ window.REHAB_DATA = [
     "phone": "051-756-0081",
     "sources": "https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "후보/전화확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "92",
@@ -1727,7 +1807,8 @@ window.REHAB_DATA = [
     "phone": "051-751-9775",
     "sources": "http://anorectum.com/main/main.php ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "95",
@@ -1740,7 +1821,7 @@ window.REHAB_DATA = [
     "careType": "입원재활/낮병동 가능",
     "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
     "specialty": "회복기 재활의료기관 / 산재 재활인증",
-    "recovery": "제3기 지정",
+    "recovery": "지정(제3기)",
     "workersComp": "재활인증 확인",
     "autoInsurance": "확인필요",
     "dayRehab": "운영 확인(홈페이지 공개자료 기준)",
@@ -1748,7 +1829,8 @@ window.REHAB_DATA = [
     "phone": "051-325-9700",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.brhmc.or.kr/InfoHpt/M30304.do / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
-    "notes": "성인재활 낮병동/주간라운지 공개자료 확인"
+    "notes": "성인재활 낮병동/주간라운지 공개자료 확인",
+    "category": "회복기 지정"
   },
   {
     "id": "96",
@@ -1769,7 +1851,8 @@ window.REHAB_DATA = [
     "phone": "0507-1325-0302",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
-    "notes": "산재재활인증_부산 기존 목록 기준"
+    "notes": "산재재활인증_부산 기존 목록 기준",
+    "category": "비회복기 병원"
   },
   {
     "id": "97",
@@ -1790,7 +1873,8 @@ window.REHAB_DATA = [
     "phone": "051-322-3000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://smartrm.net/notice_detail.php?no=732 / https://www.comwel.or.kr/comwel/comp/trmt/rein02.jsp",
     "verification": "HIRA 2026.3 확인",
-    "notes": "근로복지공단 산재보험 재활인증의료기관 공지"
+    "notes": "근로복지공단 산재보험 재활인증의료기관 공지",
+    "category": "비회복기 병원"
   },
   {
     "id": "98",
@@ -1811,7 +1895,8 @@ window.REHAB_DATA = [
     "phone": "051-322-0900",
     "sources": "http://www.samsun.or.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 수 확인 필요"
+    "notes": "재활의학과 전문의 수 확인 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "99",
@@ -1832,7 +1917,8 @@ window.REHAB_DATA = [
     "phone": "1800-3100",
     "sources": "https://www.mpm.go.kr/mpm/info/compens/compens07/compens0702",
     "verification": "공개자료 확인",
-    "notes": "전문재활치료 이용가능 의료기관 목록에 보훈공단 부산보훈병원 재활센터"
+    "notes": "전문재활치료 이용가능 의료기관 목록에 보훈공단 부산보훈병원 재활센터",
+    "category": "비회복기 병원"
   },
   {
     "id": "100",
@@ -1853,7 +1939,8 @@ window.REHAB_DATA = [
     "phone": "051-320-6800",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "101",
@@ -1874,7 +1961,8 @@ window.REHAB_DATA = [
     "phone": "051-327-9000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "103",
@@ -1895,7 +1983,8 @@ window.REHAB_DATA = [
     "phone": "051-720-5114",
     "sources": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4MiQyNjEyMjIjNjEjJDEjJDAjJDgz",
     "verification": "HIRA 기본정보 확인",
-    "notes": "재활의학과 전문의 수 확인 필요"
+    "notes": "재활의학과 전문의 수 확인 필요",
+    "category": "비회복기 병원"
   },
   {
     "id": "104",
@@ -1916,7 +2005,8 @@ window.REHAB_DATA = [
     "phone": "051-780-0600",
     "sources": "https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "후보/전화확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "105",
@@ -1937,7 +2027,8 @@ window.REHAB_DATA = [
     "phone": "051-723-0171",
     "sources": "http://www.gjhp.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과 전문의 여부 확인"
+    "notes": "재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "106",
@@ -1958,7 +2049,8 @@ window.REHAB_DATA = [
     "phone": "051-715-0225",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMiMkMCMkMDAkNDgxOTYxIzMxIyQxIyQ3IyQwMyQzNjEyMjIjNjEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "재활의학과는 0명이므로 재활의학과 보유 목록과 구분"
+    "notes": "재활의학과는 0명이므로 재활의학과 보유 목록과 구분",
+    "category": "의원"
   },
   {
     "id": "107",
@@ -1979,7 +2071,8 @@ window.REHAB_DATA = [
     "phone": "051-747-0079",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkOTkkNTgxMzUxIzExIyQxIyQ3IyQwMyQyNjE4MzIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "108",
@@ -2000,7 +2093,8 @@ window.REHAB_DATA = [
     "phone": "051-927-7582",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
     "verification": "HIRA 2026.3 확인",
-    "notes": "소아재활/재활의학과 전문의 여부 확인"
+    "notes": "소아재활/재활의학과 전문의 여부 확인",
+    "category": "비회복기 병원"
   },
   {
     "id": "110",
@@ -2021,7 +2115,8 @@ window.REHAB_DATA = [
     "phone": "051-243-1075",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQxIyQ3OSQzNjEwMDIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 홈페이지상 입원치료 안내 확인, 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 홈페이지상 입원치료 안내 확인, 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "111",
@@ -2042,7 +2137,8 @@ window.REHAB_DATA = [
     "phone": "051-791-0070",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxMTkxIzExIyQxIyQzIyQ3MiQzNjE0ODEjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "112",
@@ -2063,7 +2159,8 @@ window.REHAB_DATA = [
     "phone": "051-867-5101",
     "sources": "http://www.demc.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxMTkxIzExIyQxIyQzIyQ3OSQyNjE4MzIjNjEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "113",
@@ -2084,7 +2181,8 @@ window.REHAB_DATA = [
     "phone": "051-711-1575",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQ5IyQ5OSQ0NjE0ODEjNTEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "114",
@@ -2105,7 +2203,8 @@ window.REHAB_DATA = [
     "phone": "051-515-8275",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQ1IyQ3OSQzNjE4MzIjNjEjJDEjJDAjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "115",
@@ -2126,7 +2225,8 @@ window.REHAB_DATA = [
     "phone": "051-504-1055",
     "sources": "http://good-body.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzMxIyQxIyQzIyQ3MiQyNjEwMDIjODEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "116",
@@ -2147,7 +2247,8 @@ window.REHAB_DATA = [
     "phone": "051-622-7591",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzQxIyQyIyQ3IyQwMCQyNjE0ODEjNTEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "117",
@@ -2168,7 +2269,8 @@ window.REHAB_DATA = [
     "phone": "051-627-2727",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQyIyQ5IyQwMCQ0NjEwMDIjODEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "118",
@@ -2189,7 +2291,8 @@ window.REHAB_DATA = [
     "phone": "051-791-1075",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzExIyQxIyQ3IyQ4OSQyNjE0ODEjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "119",
@@ -2210,7 +2313,8 @@ window.REHAB_DATA = [
     "phone": "051-622-7588",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQ1IyQ5MiQzNjE0ODEjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "120",
@@ -2231,7 +2335,8 @@ window.REHAB_DATA = [
     "phone": "051-635-6352",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzExIyQxIyQ3IyQxMyQzNjEwMDIjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "121",
@@ -2252,7 +2357,8 @@ window.REHAB_DATA = [
     "phone": "051-362-8901",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQxIyQxMyQ0NjE0ODEjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "122",
@@ -2273,7 +2379,8 @@ window.REHAB_DATA = [
     "phone": "051-361-3737",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzExIyQxIyQ3IyQ3MiQzNjEwMDIjNDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "123",
@@ -2294,7 +2401,8 @@ window.REHAB_DATA = [
     "phone": "051-338-5775",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzUxIyQxIyQxIyQ3OSQzNjE4MzIjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "124",
@@ -2315,7 +2423,8 @@ window.REHAB_DATA = [
     "phone": "051-338-1075",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzUxIyQxIyQxIyQxMyQyNjEyMjIjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "125",
@@ -2336,7 +2445,8 @@ window.REHAB_DATA = [
     "phone": "051-362-1836",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQyIyQ5IyQwMCQyNjEyMjIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "126",
@@ -2357,7 +2467,8 @@ window.REHAB_DATA = [
     "phone": "051-704-1500",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQ1IyQ4MiQzNjEyMjIjNDEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "127",
@@ -2378,7 +2489,8 @@ window.REHAB_DATA = [
     "phone": "051-702-6210",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQ1IyQ5OSQzNjEyMjIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "128",
@@ -2399,7 +2511,8 @@ window.REHAB_DATA = [
     "phone": "051-701-0020",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzUxIyQxIyQxIyQ5MiQyNjE4MzIjODEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "129",
@@ -2420,7 +2533,8 @@ window.REHAB_DATA = [
     "phone": "051-291-1075",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzExIyQxIyQ3IyQ2MiQyNjE4MzIjNTEjJDEjJDIjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "130",
@@ -2441,7 +2555,8 @@ window.REHAB_DATA = [
     "phone": "051-291-0022",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQxIyQ5MiQyNjE4MzIjNjEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "131",
@@ -2462,7 +2577,8 @@ window.REHAB_DATA = [
     "phone": "051-266-8787",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzIxIyQxIyQ1IyQ4OSQyNjE4MzIjODEjJDEjJDIjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "132",
@@ -2483,7 +2599,8 @@ window.REHAB_DATA = [
     "phone": "051-262-0913",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQ1IyQ5OSQyNjE0ODEjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "133",
@@ -2504,7 +2621,8 @@ window.REHAB_DATA = [
     "phone": "051-266-2690",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQyIyQxIyQwMCQzNjEwMDIjNTEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "134",
@@ -2525,7 +2643,8 @@ window.REHAB_DATA = [
     "phone": "051-517-1075",
     "sources": "http://www.heakwang.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "135",
@@ -2546,7 +2665,8 @@ window.REHAB_DATA = [
     "phone": "051-751-1075",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzExIyQxIyQ3IyQ3MiQyNjEwMDIjODEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 사용자 지적 누락기관으로 우선 추가. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 사용자 지적 누락기관으로 우선 추가. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "136",
@@ -2567,7 +2687,8 @@ window.REHAB_DATA = [
     "phone": "051-714-1575",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzExIyQxIyQ3IyQ3OSQyNjE0ODEjNjEjJDEjJDAjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "137",
@@ -2588,7 +2709,8 @@ window.REHAB_DATA = [
     "phone": "051-755-5055",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQyIyQ1IyQwMCQyNjE4MzIjNTEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "138",
@@ -2609,7 +2731,8 @@ window.REHAB_DATA = [
     "phone": "051-758-8885",
     "sources": "http://www.diet-hanbang.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzUxIyQxIyQ1IyQwMyQzNjEyMjIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "139",
@@ -2630,7 +2753,8 @@ window.REHAB_DATA = [
     "phone": "051-761-0014",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzUxIyQxIyQxIyQxMyQ0NjE0ODEjODEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "140",
@@ -2651,7 +2775,8 @@ window.REHAB_DATA = [
     "phone": "051-756-3872",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzExIyQxIyQ3IyQ2MiQzNjE4MzIjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "141",
@@ -2672,7 +2797,8 @@ window.REHAB_DATA = [
     "phone": "051-752-9811",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzUxIyQxIyQxIyQ2MiQyNjEwMDIjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "142",
@@ -2693,7 +2819,8 @@ window.REHAB_DATA = [
     "phone": "051-205-5382",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzMxIyQxIyQzIyQxMyQzNjEyMjIjNTEjJDEjJDYjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "143",
@@ -2714,7 +2841,8 @@ window.REHAB_DATA = [
     "phone": "051-754-7501",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkMzgxNzAyIzMxIyQxIyQ3IyQ5MiQyNjEyMjIjNTEjJDEjJDIjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "144",
@@ -2735,7 +2863,8 @@ window.REHAB_DATA = [
     "phone": "051-711-3881",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxOTYxIzIxIyQxIyQ1IyQ2MiQzNjEyMjIjNjEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "145",
@@ -2756,7 +2885,8 @@ window.REHAB_DATA = [
     "phone": "051-623-7510",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.junginbubu.com/ ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?isNewWindow=Y&ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzUxIyQxIyQ1IyQ5OSQyNjE0ODEjNjEjJDEjJDAjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방내과 1명 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방내과 1명 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "146",
@@ -2777,7 +2907,8 @@ window.REHAB_DATA = [
     "phone": "051-752-9981",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.malgeunsup998.com/",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방내과 1명 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방내과 1명 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "147",
@@ -2798,7 +2929,8 @@ window.REHAB_DATA = [
     "phone": "051-754-1175",
     "sources": "http://www.miso-dam.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzUxIyQxIyQxIyQ4MiQzNjE0ODEjNDEjJDEjJDQjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA 기본정보 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "148",
@@ -2819,7 +2951,8 @@ window.REHAB_DATA = [
     "phone": "051-724-2800",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzExIyQxIyQ3IyQ3OSQzNjE0ODEjNDEjJDEjJDgjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "149",
@@ -2840,7 +2973,8 @@ window.REHAB_DATA = [
     "phone": "051-723-8575",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTAxMiM1MSMkMSMkMCMkMTMkNDgxMzUxIzUxIyQyIyQ1IyQwMCQzNjE0ODEjNjEjJDEjJDAjJDgz",
     "verification": "HIRA 2026.3 확인",
-    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요."
+    "notes": "HIRA에서 한방재활의학과 전문의 수 확인. 자보/산재는 전화확인 필요.",
+    "category": "한방"
   },
   {
     "id": "151",
@@ -2862,7 +2996,8 @@ window.REHAB_DATA = [
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://seumhospital.com/ ; https://seumhospital.com/sub/?pid=rehabilitation-1",
     "verification": "HIRA 2026.3 확인",
     "notes": "기존 표 누락 보강. 회복기 지정기관은 아니며, 산재/자보/낮병동은 전화확인 필요.",
-    "youtube": "https://www.youtube.com/@seumhospital"
+    "youtube": "https://www.youtube.com/@seumhospital",
+    "category": "비회복기 병원"
   },
   {
     "id": "152",
@@ -2883,7 +3018,8 @@ window.REHAB_DATA = [
     "phone": "051-500-1100",
     "sources": "https://believesewoong.co.kr/",
     "verification": "홈페이지 확인",
-    "notes": "홈페이지 진료과 목록에 재활의학과는 명시 확인 안 됨. 스포츠재활센터가 있어 재활 관련 병원으로 보강."
+    "notes": "홈페이지 진료과 목록에 재활의학과는 명시 확인 안 됨. 스포츠재활센터가 있어 재활 관련 병원으로 보강.",
+    "category": "비회복기 병원"
   },
   {
     "id": "154",
@@ -2904,7 +3040,8 @@ window.REHAB_DATA = [
     "phone": "051-508-0011",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://daumhospital.co.kr/ ; https://daumhospital.co.kr/sub02/sub06_01.php",
     "verification": "HIRA 2026.3 확인",
-    "notes": "신체재활의학과 병원과 구분 필요. 원내전화번호에 주간재활센터 낮병원 번호 확인."
+    "notes": "신체재활의학과 병원과 구분 필요. 원내전화번호에 주간재활센터 낮병원 번호 확인.",
+    "category": "비회복기 병원"
   },
   {
     "id": "155",
@@ -2925,7 +3062,8 @@ window.REHAB_DATA = [
     "phone": "051-6072-0758",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.busangh.or.kr/ ; https://www.busan.go.kr/news/snsbusan01/view?dataNo=21214",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "157",
@@ -2946,7 +3084,8 @@ window.REHAB_DATA = [
     "phone": "051-202-1370",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925 ; https://www.xn--4-277es3w1sb5ya53lzzmkjb99a5g.com/",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-2",
@@ -2967,7 +3106,8 @@ window.REHAB_DATA = [
     "phone": "051-514-0075",
     "sources": "https://www.boram-hospital.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-4",
@@ -2988,7 +3128,8 @@ window.REHAB_DATA = [
     "phone": "051-529-5500",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-5",
@@ -3009,7 +3150,8 @@ window.REHAB_DATA = [
     "phone": "051-582-5757",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-6",
@@ -3030,7 +3172,8 @@ window.REHAB_DATA = [
     "phone": "051-513-1284",
     "sources": "http://naranetwork.net ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-7",
@@ -3051,7 +3194,8 @@ window.REHAB_DATA = [
     "phone": "051-582-1234",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-8",
@@ -3072,7 +3216,8 @@ window.REHAB_DATA = [
     "phone": "051-931-0119",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-9",
@@ -3093,7 +3238,8 @@ window.REHAB_DATA = [
     "phone": "051-529-2408",
     "sources": "http://www.ohsilver.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-10",
@@ -3114,7 +3260,8 @@ window.REHAB_DATA = [
     "phone": "051-517-8211",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-11",
@@ -3135,7 +3282,8 @@ window.REHAB_DATA = [
     "phone": "051-527-3800",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-12",
@@ -3156,7 +3304,8 @@ window.REHAB_DATA = [
     "phone": "051-509-3000",
     "sources": "http://www.dongnaehanseo.or.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-13",
@@ -3177,7 +3326,8 @@ window.REHAB_DATA = [
     "phone": "051-468-9700",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-14",
@@ -3198,7 +3348,8 @@ window.REHAB_DATA = [
     "phone": "051-516-9898",
     "sources": "https://ns.kjj9988.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-15",
@@ -3219,7 +3370,8 @@ window.REHAB_DATA = [
     "phone": "051-521-7581",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-16",
@@ -3240,7 +3392,8 @@ window.REHAB_DATA = [
     "phone": "051-714-0098",
     "sources": "http://purunhospi.com ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-17",
@@ -3261,7 +3414,8 @@ window.REHAB_DATA = [
     "phone": "051-722-4848",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-18",
@@ -3282,7 +3436,8 @@ window.REHAB_DATA = [
     "phone": "051-741-7525",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-19",
@@ -3303,7 +3458,8 @@ window.REHAB_DATA = [
     "phone": "051-529-1524",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-21",
@@ -3324,7 +3480,8 @@ window.REHAB_DATA = [
     "phone": "051-721-7582",
     "sources": "http://www.hdcare.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-23",
@@ -3345,7 +3502,8 @@ window.REHAB_DATA = [
     "phone": "051-628-6005",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-24",
@@ -3366,7 +3524,8 @@ window.REHAB_DATA = [
     "phone": "051-625-3001",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-26",
@@ -3387,7 +3546,8 @@ window.REHAB_DATA = [
     "phone": "051-774-1004",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-27",
@@ -3408,7 +3568,8 @@ window.REHAB_DATA = [
     "phone": "051-644-7733",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-28",
@@ -3429,7 +3590,8 @@ window.REHAB_DATA = [
     "phone": "051-624-6600",
     "sources": "https://www.hyomedi.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-29",
@@ -3450,7 +3612,8 @@ window.REHAB_DATA = [
     "phone": "051-634-1121",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-31",
@@ -3471,7 +3634,8 @@ window.REHAB_DATA = [
     "phone": "051-466-1004",
     "sources": "http://www.silverslife.com ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-32",
@@ -3492,7 +3656,8 @@ window.REHAB_DATA = [
     "phone": "051-643-8100",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-34",
@@ -3513,7 +3678,8 @@ window.REHAB_DATA = [
     "phone": "051-532-1005",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-35",
@@ -3534,7 +3700,8 @@ window.REHAB_DATA = [
     "phone": "051-507-7714",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-36",
@@ -3555,7 +3722,8 @@ window.REHAB_DATA = [
     "phone": "051-931-7000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-37",
@@ -3576,7 +3744,8 @@ window.REHAB_DATA = [
     "phone": "051-555-6533",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-38",
@@ -3597,7 +3766,8 @@ window.REHAB_DATA = [
     "phone": "051-501-7500",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-39",
@@ -3618,7 +3788,8 @@ window.REHAB_DATA = [
     "phone": "051-500-1500",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-40",
@@ -3639,7 +3810,8 @@ window.REHAB_DATA = [
     "phone": "051-520-7700",
     "sources": "http://www.aein.or.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-41",
@@ -3660,7 +3832,8 @@ window.REHAB_DATA = [
     "phone": "051-500-9000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-43",
@@ -3681,7 +3854,8 @@ window.REHAB_DATA = [
     "phone": "051-554-8811",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-44",
@@ -3702,7 +3876,8 @@ window.REHAB_DATA = [
     "phone": "051-555-5850",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-45",
@@ -3723,7 +3898,8 @@ window.REHAB_DATA = [
     "phone": "051-581-5757",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-46",
@@ -3744,7 +3920,8 @@ window.REHAB_DATA = [
     "phone": "051-553-0050",
     "sources": "http://www.cham-love.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-47",
@@ -3765,7 +3942,8 @@ window.REHAB_DATA = [
     "phone": "051-557-7011",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-48",
@@ -3786,7 +3964,8 @@ window.REHAB_DATA = [
     "phone": "051-525-7711",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-49",
@@ -3807,7 +3986,8 @@ window.REHAB_DATA = [
     "phone": "051-582-7001",
     "sources": "http://www.개금중앙요양병원.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-50",
@@ -3828,7 +4008,8 @@ window.REHAB_DATA = [
     "phone": "051-806-1190",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-52",
@@ -3849,7 +4030,8 @@ window.REHAB_DATA = [
     "phone": "051-928-6000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-53",
@@ -3870,7 +4052,8 @@ window.REHAB_DATA = [
     "phone": "051-816-9595",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-54",
@@ -3891,7 +4074,8 @@ window.REHAB_DATA = [
     "phone": "051-607-0810",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-55",
@@ -3912,7 +4096,8 @@ window.REHAB_DATA = [
     "phone": "051-633-8171",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-56",
@@ -3933,7 +4118,8 @@ window.REHAB_DATA = [
     "phone": "051-817-5678",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-58",
@@ -3954,7 +4140,8 @@ window.REHAB_DATA = [
     "phone": "051-750-7000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-60",
@@ -3975,7 +4162,8 @@ window.REHAB_DATA = [
     "phone": "051-817-7575",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-61",
@@ -3996,7 +4184,8 @@ window.REHAB_DATA = [
     "phone": "051-333-8135",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-62",
@@ -4017,7 +4206,8 @@ window.REHAB_DATA = [
     "phone": "051-332-5060",
     "sources": "http://www.nsj.or.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-63",
@@ -4038,7 +4228,8 @@ window.REHAB_DATA = [
     "phone": "051-332-7800",
     "sources": "http://cafe.daum.net/dsr. ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-64",
@@ -4059,7 +4250,8 @@ window.REHAB_DATA = [
     "phone": "051-939-8800",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-66",
@@ -4080,7 +4272,8 @@ window.REHAB_DATA = [
     "phone": "051-333-0707",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-67",
@@ -4101,7 +4294,8 @@ window.REHAB_DATA = [
     "phone": "051-361-3500",
     "sources": "http://wooriyoyang.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-68",
@@ -4122,7 +4316,8 @@ window.REHAB_DATA = [
     "phone": "051-333-8600",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-69",
@@ -4143,7 +4338,8 @@ window.REHAB_DATA = [
     "phone": "051-995-0900",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-70",
@@ -4164,7 +4360,8 @@ window.REHAB_DATA = [
     "phone": "051-927-7000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-71",
@@ -4185,7 +4382,8 @@ window.REHAB_DATA = [
     "phone": "051-333-1201",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-72",
@@ -4206,7 +4404,8 @@ window.REHAB_DATA = [
     "phone": "051-332-1114",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-73",
@@ -4227,7 +4426,8 @@ window.REHAB_DATA = [
     "phone": "051-341-0119",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-74",
@@ -4248,7 +4448,8 @@ window.REHAB_DATA = [
     "phone": "051-329-9000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-75",
@@ -4269,7 +4470,8 @@ window.REHAB_DATA = [
     "phone": "051-327-3333",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-77",
@@ -4290,7 +4492,8 @@ window.REHAB_DATA = [
     "phone": "051-995-7799",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-78",
@@ -4311,7 +4514,8 @@ window.REHAB_DATA = [
     "phone": "051-315-0030",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-79",
@@ -4332,7 +4536,8 @@ window.REHAB_DATA = [
     "phone": "051-326-0900",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-80",
@@ -4353,7 +4558,8 @@ window.REHAB_DATA = [
     "phone": "051-325-0300",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-81",
@@ -4374,7 +4580,8 @@ window.REHAB_DATA = [
     "phone": "051-305-7002",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-82",
@@ -4395,7 +4602,8 @@ window.REHAB_DATA = [
     "phone": "051-301-0011",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-83",
@@ -4416,7 +4624,8 @@ window.REHAB_DATA = [
     "phone": "051-328-8251",
     "sources": "http://www.hankookhos.com/default.htm ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-84",
@@ -4437,7 +4646,8 @@ window.REHAB_DATA = [
     "phone": "051-304-1002",
     "sources": "http://www.smartbusan.co.kr/~hyosung/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-85",
@@ -4458,7 +4668,8 @@ window.REHAB_DATA = [
     "phone": "051-314-2280",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-86",
@@ -4479,7 +4690,8 @@ window.REHAB_DATA = [
     "phone": "051-601-8600",
     "sources": "https://busancare.bohun.or.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-87",
@@ -4500,7 +4712,8 @@ window.REHAB_DATA = [
     "phone": "051-207-5131",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-88",
@@ -4521,7 +4734,8 @@ window.REHAB_DATA = [
     "phone": "051-262-3457",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-90",
@@ -4542,7 +4756,8 @@ window.REHAB_DATA = [
     "phone": "051-600-3800",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-91",
@@ -4563,7 +4778,8 @@ window.REHAB_DATA = [
     "phone": "051-791-2222",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-93",
@@ -4584,7 +4800,8 @@ window.REHAB_DATA = [
     "phone": "051-202-8899",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-94",
@@ -4605,7 +4822,8 @@ window.REHAB_DATA = [
     "phone": "051-293-0013",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-95",
@@ -4626,7 +4844,8 @@ window.REHAB_DATA = [
     "phone": "051-264-0100",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-96",
@@ -4647,7 +4866,8 @@ window.REHAB_DATA = [
     "phone": "051-204-1133",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-97",
@@ -4668,7 +4888,8 @@ window.REHAB_DATA = [
     "phone": "051-987-7900",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-98",
@@ -4689,7 +4910,8 @@ window.REHAB_DATA = [
     "phone": "051-220-7000",
     "sources": "http://www.goodsarang.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-99",
@@ -4710,7 +4932,8 @@ window.REHAB_DATA = [
     "phone": "051-714-3533",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-100",
@@ -4731,7 +4954,8 @@ window.REHAB_DATA = [
     "phone": "051-208-7500",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-101",
@@ -4752,7 +4976,8 @@ window.REHAB_DATA = [
     "phone": "051-997-0001",
     "sources": "http://www.bshd.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-102",
@@ -4773,7 +4998,8 @@ window.REHAB_DATA = [
     "phone": "051-982-1004",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-103",
@@ -4794,7 +5020,8 @@ window.REHAB_DATA = [
     "phone": "051-293-9500",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-106",
@@ -4815,7 +5042,8 @@ window.REHAB_DATA = [
     "phone": "051-260-6600",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-107",
@@ -4836,7 +5064,8 @@ window.REHAB_DATA = [
     "phone": "051-714-1714",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-108",
@@ -4857,7 +5086,8 @@ window.REHAB_DATA = [
     "phone": "051-250-3000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-109",
@@ -4878,7 +5108,8 @@ window.REHAB_DATA = [
     "phone": "051-244-3315",
     "sources": "https://www.songdohosp.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-110",
@@ -4899,7 +5130,8 @@ window.REHAB_DATA = [
     "phone": "051-244-2446",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-111",
@@ -4920,7 +5152,8 @@ window.REHAB_DATA = [
     "phone": "051-752-8000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-112",
@@ -4941,7 +5174,8 @@ window.REHAB_DATA = [
     "phone": "051-745-5200",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-113",
@@ -4962,7 +5196,8 @@ window.REHAB_DATA = [
     "phone": "051-710-0119",
     "sources": "http://www.xn--sy2btbu0l81m8hbmk.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-114",
@@ -4983,7 +5218,8 @@ window.REHAB_DATA = [
     "phone": "051-935-3000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-115",
@@ -5004,7 +5240,8 @@ window.REHAB_DATA = [
     "phone": "051-755-8555",
     "sources": "https://www.centumhaein.com ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-116",
@@ -5025,7 +5262,8 @@ window.REHAB_DATA = [
     "phone": "051-625-1122",
     "sources": "http://insarang.or.kr/gnuboard4/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-117",
@@ -5046,7 +5284,8 @@ window.REHAB_DATA = [
     "phone": "051-758-7777",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-118",
@@ -5067,7 +5306,8 @@ window.REHAB_DATA = [
     "phone": "051-753-9595",
     "sources": "http://www.100sal.co.kr/main/main.htm ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-119",
@@ -5088,7 +5328,8 @@ window.REHAB_DATA = [
     "phone": "051-752-6100",
     "sources": "http://www.onefm.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-120",
@@ -5109,7 +5350,8 @@ window.REHAB_DATA = [
     "phone": "051-581-5481",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-122",
@@ -5130,7 +5372,8 @@ window.REHAB_DATA = [
     "phone": "051-717-0123",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-124",
@@ -5151,7 +5394,8 @@ window.REHAB_DATA = [
     "phone": "051-757-8007",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-125",
@@ -5172,7 +5416,8 @@ window.REHAB_DATA = [
     "phone": "051-759-9119",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-126",
@@ -5193,7 +5438,8 @@ window.REHAB_DATA = [
     "phone": "051-867-3171",
     "sources": "http://cityhospital.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-128",
@@ -5214,7 +5460,8 @@ window.REHAB_DATA = [
     "phone": "051-867-4428",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-129",
@@ -5235,7 +5482,8 @@ window.REHAB_DATA = [
     "phone": "051-867-7500",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-130",
@@ -5256,7 +5504,8 @@ window.REHAB_DATA = [
     "phone": "051-865-0300",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-131",
@@ -5277,7 +5526,8 @@ window.REHAB_DATA = [
     "phone": "051-503-7871",
     "sources": "http://www.ehosan.com/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-132",
@@ -5298,7 +5548,8 @@ window.REHAB_DATA = [
     "phone": "051-403-9971",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-133",
@@ -5319,7 +5570,8 @@ window.REHAB_DATA = [
     "phone": "051-417-9400",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-134",
@@ -5340,7 +5592,8 @@ window.REHAB_DATA = [
     "phone": "051-412-2441",
     "sources": "http://www.injehosp.co.kr ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-135",
@@ -5361,7 +5614,8 @@ window.REHAB_DATA = [
     "phone": "051-410-1601",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-136",
@@ -5382,7 +5636,8 @@ window.REHAB_DATA = [
     "phone": "051-717-3101",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-137",
@@ -5403,7 +5658,8 @@ window.REHAB_DATA = [
     "phone": "051-464-1010",
     "sources": "https://www.simdang.co.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-138",
@@ -5424,7 +5680,8 @@ window.REHAB_DATA = [
     "phone": "051-246-0505",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-139",
@@ -5445,7 +5702,8 @@ window.REHAB_DATA = [
     "phone": "051-243-8800",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-140",
@@ -5466,7 +5724,8 @@ window.REHAB_DATA = [
     "phone": "051-741-5668",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-141",
@@ -5487,7 +5746,8 @@ window.REHAB_DATA = [
     "phone": "051-744-5275",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-142",
@@ -5508,7 +5768,8 @@ window.REHAB_DATA = [
     "phone": "051-543-9100",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-145",
@@ -5529,7 +5790,8 @@ window.REHAB_DATA = [
     "phone": "051-781-2600",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-146",
@@ -5550,7 +5812,8 @@ window.REHAB_DATA = [
     "phone": "051-746-8787",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-147",
@@ -5571,7 +5834,8 @@ window.REHAB_DATA = [
     "phone": "051-782-7400",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-148",
@@ -5592,7 +5856,8 @@ window.REHAB_DATA = [
     "phone": "051-784-7297",
     "sources": "https://www.centumhospital.kr/ ; https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-149",
@@ -5613,7 +5878,8 @@ window.REHAB_DATA = [
     "phone": "051-544-8899",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-150",
@@ -5634,7 +5900,8 @@ window.REHAB_DATA = [
     "phone": "051-929-2000",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   },
   {
     "id": "hira-care-151",
@@ -5655,6 +5922,7 @@ window.REHAB_DATA = [
     "phone": "051-743-5555",
     "sources": "https://opendata.hira.or.kr/op/opc/selectOpenData.do?sno=11925",
     "verification": "HIRA 2026.3 확인",
-    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인."
+    "notes": "2026년 3월 심평원 병원정보서비스 운영 목록. 재활의학과·치료실 운영 여부는 기관별 확인.",
+    "category": "요양병원"
   }
 ];
