@@ -783,27 +783,6 @@ window.REHAB_DATA = [
     "notes": "재활의학과 전문의 수 확인 필요"
   },
   {
-    "id": "41",
-    "district": "남구",
-    "name": "좋은강안병원",
-    "type": "종합병원",
-    "inclusion": "재활의학과 보유 종합병원 후보",
-    "rehabDept": "확인필요",
-    "specialists": "확인필요",
-    "careType": "외래/입원 가능성",
-    "conditions": "뇌졸중, 뇌손상, 척수손상, 파킨슨병, 보행장애, 연하·인지·언어재활, 일상생활동작 재활",
-    "specialty": "종합병원 재활/물리치료",
-    "recovery": "해당없음",
-    "workersComp": "산재지정 여부 확인필요",
-    "autoInsurance": "확인필요",
-    "dayRehab": "확인필요",
-    "address": "부산 수영구 수영로 493(남구 인접권)",
-    "phone": "051-625-0900",
-    "sources": "https://www.hira.or.kr/ra/hosp/getHealthMap.do?pgmid=HIRAA030002010000",
-    "verification": "후보/전화확인",
-    "notes": "행정구는 수영구이나 남구권 의뢰에서 함께 검토"
-  },
-  {
     "id": "42",
     "district": "남구",
     "name": "그랜드자연요양병원",
